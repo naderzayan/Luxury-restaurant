@@ -1,0 +1,73 @@
+.info_contact {
+  background: #fff;
+  padding: 120px 20px;
+
+  h1 {
+    font-size: 25px;
+    background: transparent;
+    text-align: center;
+  }
+  p {
+    font-size: 20px;
+    background: transparent;
+    text-align: center;
+  }
+}
+
+.leave_a_message {
+  align-content: center;
+  text-align: center;
+  background: rgb(245, 198, 110);
+  height: 50vh;
+}
+
+.text {
+  background: transparent;
+  padding: 0.5em;
+
+  .name {
+    padding-inline: 2em;
+    width: 25%;
+    height: 2em;
+    border: 2px solid orangered;
+    border-radius: 1em;
+  }
+
+  .email {
+    padding-inline: 2em;
+    width: 25%;
+    height: 2em;
+    border: 2px solid orangered;
+    border-radius: 1em;
+  }
+
+  .message {
+    padding-inline: 2em;
+    width: 25%;
+    height: 8em;
+    border: 2px solid orangered;
+    border-radius: 1em;
+  }
+
+  input {
+    color: orangered;
+    background: transparent;
+  }
+}
+.text_submit_btn {
+  background: transparent;
+  button {
+    width: 25%;
+    padding: 1em;
+    font-size: 18px;
+    background: orangered;
+    color: #fff;
+    border: none;
+    border-radius: 1em;
+  }
+  button:hover {
+    background: orange;
+    color: #000;
+    border: 2px solid #000;
+  }
+}

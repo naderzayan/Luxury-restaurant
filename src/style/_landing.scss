@@ -1,0 +1,208 @@
+.mainOfSec {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 2.5em;
+}
+
+.mainOfSale {
+  background: orange;
+  border-radius: 1em;
+  height: 60vh;
+  width: 300px;
+  padding: 1em;
+  text-align: center;
+  align-content: center;
+  position: relative;
+}
+
+.sale {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #99e54d;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+  top: -50px;
+  left: -40px;
+}
+
+.sale h2,
+.sale p {
+  background: transparent;
+}
+
+.titels {
+  padding: 2em;
+  background: transparent;
+}
+
+.titels h3,
+.titels h5 {
+  color: #fff;
+  font-size: 20px;
+  background: transparent;
+}
+
+.btn {
+  padding: 1em;
+  background: transparent;
+}
+
+.btn button {
+  background: orangered;
+  color: #fff;
+  width: 40%;
+  height: 3em;
+  border: none;
+  border-radius: 1em;
+  cursor: pointer;
+}
+
+.btn button:hover {
+  background: orange;
+  color: #000;
+  border: 2px solid #000;
+}
+
+img {
+  height: 600px;
+  width: 600px;
+  border-radius: 1em;
+}
+
+
+.mainOfMenu {
+  h1 {
+    text-align: center;
+    color: #fff;
+    padding: 1em;
+  }
+  .view_our_menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5em;
+
+    p {
+      display: flex;
+      justify-content: center;
+      padding: 0.5em;
+      font-size: 25px;
+      color: #fff;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: center;
+      padding: 1em;
+    }
+  }
+}
+
+.our_restaurant {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1em;
+  gap: 1em;
+
+  p {
+    color: #fff;
+  }
+  h1 {
+    color: #fff;
+  }
+  .btn {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    button {
+      border: none;
+      border-radius: 1em;
+      background: orangered;
+    }
+    button:hover {
+      border: 2px solid #000;
+      background: orange;
+    }
+  }
+  .info {
+    background: #63c500;
+    width: 50%;
+    height: 94vh;
+    border-radius: 1em;
+    align-content: center;
+    p {
+      background: transparent;
+      color: #000;
+    }
+    h1 {
+      background: transparent;
+      color: #000;
+    }
+  }
+}
+
+.blog {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1em;
+  height: 95vh;
+  .img_blog {
+    background-image: url(/pexels-koko-rahmadie-227908.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 1em;
+    align-content: center;
+    padding: 1em;
+  }
+  h5,
+  h2,
+  p {
+    text-align: center;
+    color: #fff;
+    background: transparent;
+  }
+  .btn {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.chart_to_us {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  padding: 1.5em;
+
+  .restaurant_div,
+  .contact_div,
+  .chart_div {
+    background: #d7f7b7;
+    align-content: center;
+    text-align: center;
+    padding: 1em;
+    border-radius: 1em;
+    height: 50vh;
+    width: 46.5%;
+    h5,
+    h2,
+    .btn {
+      background: transparent;
+      font-size: 18px;
+    }
+  }
+
+  img {
+    height: 50vh;
+  }
+}

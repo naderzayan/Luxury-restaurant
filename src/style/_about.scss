@@ -1,0 +1,120 @@
+.mainOfAbout {
+    display: flex;
+    justify-content: center;
+    padding: 1em;
+    gap: 1.2em;
+    align-items: center;
+
+    .about_info {
+        h3,h2,p {
+            color: #fff;
+            padding: .2em;
+            text-align: center;
+        }
+
+        .about_btn {
+            width: 100%;
+            padding: 1em;
+            display: flex;
+            justify-content: center;
+            button {
+                background: orangered;
+                border: none;
+                border-radius: 1em;
+                color: #fff;
+                padding: 1em;
+            }
+            button:hover {
+                background: orange;
+                color: red;
+                border: 2px solid orangered;
+            }
+        }
+    }
+}
+
+.mainOfIntimate {
+    padding: 1.5em;
+    text-align: center;
+    color: #fff;
+    background: #F2AE0F;
+    height: 65vh;
+    align-content: center;
+    .intimate {
+        height: 45vh;
+        align-content: center;
+        background: #fff;
+        border-radius: 1em;
+        padding: 2em;
+    }
+    h1,p {
+        background: transparent;
+        color: #000;
+    }
+    .intimate_button {
+        background: transparent;
+    }
+    .intimate_button {
+        display: flex;
+        justify-content: center;
+        padding: 1em;
+        width: 100%;
+        button {
+            padding: 1em;
+            width: 15%;
+            background: #ADFF2F;
+            color: #fff;
+            border: none;
+            border-radius: 1em;
+        }
+        button:hover {
+            background: orange;
+            color: #000;
+            border: 2px solid #000;
+        }
+    }
+}
+
+
+.mainOfOurMission {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5em;
+    gap: 5em;
+    background: #F9F6ED;
+    height: 85vh;
+
+    .imgOfMission {
+     background: transparent; 
+     height: 100%;
+     width: 100%; 
+     img {
+        height: 450px;
+     } 
+    }
+    .infoOfMission {
+        background: transparent;
+        .missionButton {
+            background: transparent;
+            padding: 1em;
+            button {
+                background: orangered;
+                color: #fff;
+                border: none;
+                border-radius: 1em;
+                width: 50%;
+                height: 2.5em;
+            }
+            button:hover {
+                background: orange;
+                color: #000;
+                border: 2px solid #000;
+            }
+        }
+        h3,h1,p {
+            background: transparent;
+            color: #000;
+        }
+    }
+}

@@ -1,0 +1,137 @@
+.mainOfSection {
+  background-image: url("/background.jpg");
+  height: 90vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 1em;
+
+  .sale {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #99e54d;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    h2,
+    p {
+      background: transparent;
+    }
+  }
+
+  .supj {
+    padding: 2em;
+    background: transparent;
+
+    h1 {
+      font-size: 4em;
+    }
+
+    .supj-text {
+      color: #fff;
+      background: transparent;
+    }
+
+    .btn {
+      padding: 1em;
+      background: transparent;
+
+      button {
+        background: orangered;
+        color: #fff;
+        width: 15%;
+        height: 3em;
+        border: none;
+        border-radius: 1em;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: orange;
+        color: #000;
+      }
+    }
+  }
+}
+
+.foodSection {
+  display: flex;
+  justify-content: center;
+  gap: 2.5em;
+  padding: 2em;
+  margin: 2em;
+
+  img {
+    border-radius: 1em;
+    height: 300px;
+    width: 300px;
+  }
+
+  h4 {
+    color: orange;
+    text-align: center;
+  }
+}
+
+.Beef_with_ginger {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 2em;
+  margin: 2em;
+  gap: 5em;
+  h2 {
+    color: orange;
+    font-size: 20px;
+  }
+  h3 {
+    color: orangered;
+    font-size: 20px;
+  }
+  h5 {
+    color: greenyellow;
+    font-size: 20px;
+  }
+  img {
+    height: 600px;
+    width: 600px;
+    border-radius: 1em;
+  }
+}
+
+.menuSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+
+  img {
+    border-radius: 1em;
+    height: 500px;
+    width: 500px;
+  }
+  p {
+    color: #99e54d;
+    text-align: center;
+    font-size: 18px;
+  }
+  .btn {
+    display: flex;
+    justify-content: center;
+    padding: 1em;
+    button {
+      background: orangered;
+      color: #fff;
+      width: 25%;
+      height: 3em;
+      border: none;
+      border-radius: 1em;
+      cursor: pointer;
+    }
+    button:hover {
+      background: orange;
+      color: #000;
+    }
+  }
+}

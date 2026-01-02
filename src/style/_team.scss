@@ -1,0 +1,71 @@
+.mainOfTeam {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1.2em;
+
+  .infoOfTeam {
+    h1 {
+      padding: 0.5em;
+      font-size: 25px;
+      color: olive;
+    }
+    h5 {
+      padding: 0.5em;
+      font-size: 18px;
+      color: orangered;
+    }
+    p {
+      padding: 0.5em;
+      color: #fff;
+      font-size: 16px;
+    }
+    .teamButton {
+      padding: 1em;
+      button {
+        border: none;
+        border-radius: 1em;
+        background: orangered;
+        color: #fff;
+        padding: 1em;
+      }
+      button:hover {
+        border: 2px solid orangered;
+        background: orange;
+        color: #000;
+      }
+    }
+  }
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+    padding: 1em;
+    gap: 1.5em;
+  .our_team {
+    img {
+        height: 300px;
+        width: 300px;
+    }
+    p {
+      color: #fff;
+      text-align: center;
+      font-size: 20px;
+    }
+    .icon {
+        display: flex;
+        justify-content: center;
+        padding: 1em;
+        gap: 2em;
+        svg {
+            color: #fff;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        svg:hover {
+          color: aqua;
+        }
+    }
+  }
+}

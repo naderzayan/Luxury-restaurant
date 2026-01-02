@@ -1,0 +1,24 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  padding: 2em;
+  background-color: #333333;
+
+  a {
+    font-size: 1.5em;
+    text-decoration: none;
+    color: #fff;
+    background: #333333;
+    transition: 0.3s;
+  }
+
+  a:hover {
+    color: orangered;
+  }
+
+  .active {
+    color: orangered;
+    font-weight: bold;
+  }
+}
