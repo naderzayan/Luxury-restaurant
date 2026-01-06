@@ -9,10 +9,6 @@ export default function Home() {
       <NavBar />
 
       <section className="mainOfSection">
-        <div className="sale">
-          <h2>40%</h2>
-          <p>business lunch</p>
-        </div>
 
         <div className="supj">
           <h1 className="supj-text">new restaurant</h1>
